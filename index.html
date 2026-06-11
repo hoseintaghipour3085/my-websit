@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hossein | Computer Engineering Student</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#3498db;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:60px;
+    margin:auto;
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:40px;
+}
+
+.hero p{
+    margin-top:10px;
+    color:#666;
+}
+
+.section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:white;
+    padding:15px 25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+button{
+    background:#3498db;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Hossein</h1>
+
+<nav>
+<a href="#">خانه</a>
+<a href="#skills">مهارت‌ها</a>
+<a href="#projects">پروژه‌ها</a>
+<a href="#contact">تماس</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="profile">
+H
+</div>
+
+<h1>سلام، من حسین هستم</h1>
+
+<p>
+دانشجوی مهندسی کامپیوتر و علاقه‌مند به برنامه‌نویسی
+</p>
+
+<button onclick="welcome()">
+خوش آمدی
+</button>
+
+</section>
+
+<section class="section" id="skills">
+
+<h2>مهارت‌ها</h2>
+
+<div class="skills">
+
+<div class="skill">C Programming</div>
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">Problem Solving</div>
+
+<div class="skill">Git & GitHub</div>
+
+</div>
+
+</section>
+
+<section class="section" id="projects">
+
+<h2>پروژه‌ها</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>XO Game</h3>
+<p>
+بازی دوز پیشرفته نوشته شده با زبان C
+</p>
+</div>
+
+<div class="project">
+<h3>University Projects</h3>
+<p>
+تمرین‌ها و پروژه‌های دانشگاهی
+</p>
+</div>
+
+<div class="project">
+<h3>Future Website</h3>
+<p>
+پروژه‌های آینده طراحی وب
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>تماس با من</h2>
+
+<p style="text-align:center">
+برای ارتباط می‌توانید لینک‌های شبکه‌های اجتماعی خود را اینجا قرار دهید.
+</p>
+
+<div style="text-align:center">
+<button onclick="alert('به زودی اضافه می‌شود!')">
+ارتباط با من
+</button>
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Hossein | All Rights Reserved
+</p>
+
+</footer>
+
+<script>
+
+function welcome(){
+    alert("به سایت حسین خوش آمدید 🚀");
+}
+
+</script>
+
+</body>
+
+</html>
